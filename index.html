@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+<title>Private Access</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" id="fav" href="data:,">
+<link rel="stylesheet" href="styles.css"></head>
+<body id="artifacts-component-root-html">
+<div id="bgimg" hidden="" aria-hidden="true"></div>
+<div id="fxlayer" aria-hidden="true"><i class="fa"></i><i class="fs"></i><i class="fc"></i></div>
+<canvas id="rain" hidden="" aria-hidden="true"></canvas>
+<div class="lay lay-rt" id="layBack" aria-hidden="true"></div>
+<div class="lay lay-rt" id="layFront" aria-hidden="true"></div>
+<header class="top">
+  <div class="badge" id="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"></path></svg></div>
+  <span class="brand" id="brand">MEMBERS</span>
+  <div class="tools">
+    <button class="mute" id="music" type="button" hidden="">Play music</button>
+    <button class="mute" id="mute" type="button">Sound on</button>
+  </div>
+</header>
+<main>
+
+  <!-- Page 1: password -->
+  <section id="login" class="login2">
+    <div class="lleft">
+      <h1 id="lTitle">Private access</h1>
+      <p id="lText">Enter your username and password to continue.</p><div class="gstack lwins" id="lWins" hidden=""></div>
+      
+    </div>
+    <div class="lright">
+      <div class="ptitle" id="pTitle">Sign in</div>
+      <div class="ufield">
+        <label for="user" id="lUser" class="sr">Username</label>
+        <input id="user" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Username">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="10" r="3"></circle><path d="M6.2 18.6a7 7 0 0111.6 0"></path></svg>
+      </div>
+      <div class="ufield pass">
+        <label for="pw" id="lPw" class="sr">Password</label>
+        <input id="pw" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Password">
+        <button class="eye" id="eye" type="button" aria-label="Show or hide the password">Show</button>
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 018 0v3"></path></svg>
+      </div>
+      <div class="lact"><button id="go" class="gobtn" type="button">Unlock</button></div>
+      <p class="err" id="err" role="alert"></p>
+      <div class="pick" id="pickwrap" hidden=""><button class="gobtn" id="pickbtn" type="button" aria-expanded="false" aria-controls="pickbox">Preview pages</button>
+        <div class="pickbox" id="pickbox" hidden=""><input id="pickq" type="search" placeholder="Search pages..." autocomplete="off" aria-label="Search pages"><div id="picklist"></div></div></div>
+    </div>
+  </section>
+
+  <!-- Page 2: VIP zone -->
+  <section id="result" hidden="">
+    <div class="hero" id="hero">
+      <div>
+        <h1 id="vTitle">VIP ZONE</h1>
+        <p class="welcome" id="rTitle"></p>
+      </div>
+      <div class="slot" id="heroImg"></div>
+    </div>
+    <nav class="gtabs" id="gtabs" role="tablist" aria-label="Page sections" hidden=""></nav>
+    <div class="grid" id="homeGrid">
+      <div class="card" id="codeCard">
+        <h2 id="cH">Your code</h2>
+        <div class="code" id="rCode"></div>
+        <button class="pill" id="copy" type="button">Copy code</button>
+      </div>
+      <div class="card" id="infoCard">
+        <h2 id="iH">Information</h2>
+        <p class="info" id="rInfo"></p>
+      </div>
+      <div class="card wide" id="galleryCard">
+        <h2 id="gH">Gallery</h2>
+        <div class="slots" id="slots"></div>
+      </div>
+    </div>
+    <div class="gstack" id="gInline" hidden=""></div>
+    <div class="gstack" id="gTab" hidden=""></div>
+    <button class="link" id="back" type="button">Lock and go back</button>
+  </section>
+
+  <!-- Page 3: owner panel -->
+  <section id="admin" hidden="">
+    <div class="dash">
+      <aside class="side card">
+        <div class="sbrand"><span class="slogo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"></path></svg></span><span>OWNER</span></div>
+        <nav id="nav" aria-label="Owner sections"></nav>
+        <div class="suser">
+          <div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0116 0"></path></svg></div>
+          <button class="chip" id="lock2" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 018 0v3"></path></svg>Lock</button>
+        </div>
+      </aside>
+      <div class="mainc">
+        <div class="topbar">
+          <h1 id="secTitle">Settings</h1>
+          <div class="pills">
+            <button class="chip dark" id="pvlogin" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>Preview login</button>
+            <div class="chip" id="status"><i class="dot"></i><span id="statusT">All saved</span></div>
+            <label class="chip search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input id="q" type="search" placeholder="Search..." autocomplete="off" aria-label="Search this section"></label>
+            <button class="chip primary" id="save" type="button" title="Publishes every change to GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h11l3 3v13H5zM8 4v5h7V4M8 20v-6h8v6"></path></svg>Save</button>
+            <button class="chip" id="dl" type="button" title="Downloads a copy of data.js"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>Download</button>
+            <button class="chip" id="opt" type="button" title="Makes songs and pictures smaller so the file is lighter and faster"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"></path></svg>Shrink files</button>
+          </div>
+        </div>
+        <p class="notice" id="adminMsg" role="status">Press "Save" to publish your changes straight to your GitHub page. Press "Download" to get a copy of data.js instead.</p>
+        <input type="file" id="audioPick" accept="audio/*" hidden="">
+        <div id="panel"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<div id="pvbar" hidden="" role="status"><span>Preview only. Nothing here is saved.</span><button id="pvgal" type="button" hidden="">Show gallery</button><button id="pvsnd" type="button" hidden="">Play song</button><button id="pvback" type="button">Back to owner panel</button></div>
+<script>document.write('<script src="data.js?v=' + Date.now() + '"><\/script>')</script>
+<script src="lamejs.js"></script>
+<script src="app.js"></script>
+</body></html>
